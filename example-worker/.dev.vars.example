@@ -1,0 +1,2 @@
+TURSO_DATABASE_URL="libsql://somewhere/"
+TURSO_DATABASE_AUTH_TOKEN=""

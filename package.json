@@ -1,0 +1,30 @@
+{
+  "name": "turso-worker-binding",
+  "version": "0.0.1",  "type": "module",  "description": "A package to make the Turso database client behave like the Cloudflare D1 binding, allowing for easy swap-over.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zegevlier/turso-worker-binding.git"
+  },
+  "author": "zegevlier",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/zegevlier/turso-worker-binding/issues"
+  },
+  "homepage": "https://github.com/zegevlier/turso-worker-binding#readme",
+  "dependencies": {
+    "@libsql/client": "^0.17.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
