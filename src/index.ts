@@ -1,6 +1,8 @@
 import { createClient, type Client, type Config, type ResultSet } from "@libsql/client/web";
 import { D1Database, D1PreparedStatement, D1Result, D1ExecResult, D1DatabaseSession } from "./d1-interfaces";
 
+export * from "./d1-interfaces";
+
 export function createTursoBinding(config: Config): D1Database {
     const client = createClient(config);
     return new TursoD1Database(client);
